@@ -1,5 +1,9 @@
 # Revision history for dependent-monoidal-map
 
+## Unreleased
+
+* Allow aeson 2.3
+
 ## 0.1.1.5
 
 * Support GHC 9.12
