@@ -19,7 +19,7 @@ tested-with:
 library
   exposed-modules:  Data.Dependent.Map.Monoidal
   build-depends:
-      aeson                        >=1.4    && <2.3
+      aeson                        >=1.4    && <2.4
     , base                         >=4.9    && <4.22
     , constraints                  >=0.10.1 && <0.15
     , constraints-extras           >=0.3.0  && <0.5
